@@ -1,9 +1,1 @@
-hungry = input("Are u hungry?")
-
-if hungry == "yes" :
-
-    print("eat samosa")
-
-else:
-
-    print("do ur home work")
+print("hello i am vinay")
